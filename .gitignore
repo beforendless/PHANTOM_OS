@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+release
+electron/dist
+.env
+.env.local
+*.log
+.DS_Store
+
+# Uploaded vault binaries — keep placeholders in git via .gitkeep
+/storage/uploads/images/*
+!/storage/uploads/images/.gitkeep
+/storage/uploads/files/*
+!/storage/uploads/files/.gitkeep
+
